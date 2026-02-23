@@ -38,7 +38,7 @@ def test_move_with_existing_file():
         create_test_files(dst, [fname])  # 既に存在
         move_comfyui_files(src, dst)
         # タイムスタンプ付きファイルが移動されているか
-        today = datetime.now().strftime("%Y%m%d")
+        today = datetime.now().strftime("%Y%m%d%H%M")
         ts_fname = f"ComfyUI_1__{today}.png"
         assert not os.path.exists(os.path.join(src, fname))
         assert os.path.exists(os.path.join(dst, fname))
@@ -52,7 +52,7 @@ def test_move_with_existing_file_and_timestamped():
     with tempfile.TemporaryDirectory() as src, tempfile.TemporaryDirectory() as dst:
         fname = 'ComfyUI_2_.png'
         create_test_files(src, [fname])
-        today = datetime.now().strftime("%Y%m%d")
+        today = datetime.now().strftime("%Y%m%d%H%M")
         ts_fname = f"ComfyUI_2__{today}.png"
         create_test_files(dst, [fname, ts_fname])  # どちらも既に存在
         move_comfyui_files(src, dst)
