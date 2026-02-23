@@ -14,7 +14,7 @@ def move_comfyui_files(source_folder, destination_folder):
         """
         base = os.path.basename(filepath)
         name, ext = os.path.splitext(base)
-        today = datetime.now().strftime("%Y%m%d")
+        today = datetime.now().strftime("%Y%m%d%H%M")
         new_name = f"{name}_{today}{ext}"
         return os.path.join(os.path.dirname(filepath), new_name)
 
