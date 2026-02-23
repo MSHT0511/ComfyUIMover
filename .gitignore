@@ -1,0 +1,23 @@
+# Python用.gitignore（ComfyUIMover向け）
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# テストや一時ファイル
+*.tmp
+*.log
+
+# VSCode関連
+.vscode/
+
+# OSごとの不要ファイル
+.DS_Store
+Thumbs.db
+
+# 仮想環境
+venv/
+.env/
+
+# その他
+.idea/
